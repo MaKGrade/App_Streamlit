@@ -9,7 +9,7 @@ from PIL import Image
 import os
 
 # Configuration de la page
-st.set_page_config(page_title="Manga Sales Predictor", page_icon="📚", layout="wide")
+# st.set_page_config(page_title="Manga Sales Predictor", page_icon="📚", layout="wide")
 
 st.title("📚 Partie 3 - Prédiction des ventes de mangas")
 st.markdown("### Estimez le potentiel commercial d'un manga")

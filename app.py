@@ -12,12 +12,12 @@ with open('assets/style.css') as f:
     st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
 
 # Configuration de la page
-st.set_page_config(
-    page_title="ML Dashboard - Projet IA",
-    page_icon="🤖",
-    layout="wide",
-    initial_sidebar_state="expanded"
-)
+# st.set_page_config(
+#     page_title="ML Dashboard - Projet IA",
+#     page_icon="🤖",
+#     layout="wide",
+#     initial_sidebar_state="expanded"
+# )
 
 # CSS personnalisé pour un meilleur rendu
 def local_css():

@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 import plotly.express as px
 
 # Configuration de la page
-st.set_page_config(page_title="Auto-MPG Predictor", page_icon="🚗", layout="wide")
+# st.set_page_config(page_title="Auto-MPG Predictor", page_icon="🚗", layout="wide")
 
 st.title("🚗 Partie 2 - Prédiction de consommation Auto-MPG")
 st.markdown("### Estimez la consommation d'un véhicule (miles per gallon)")

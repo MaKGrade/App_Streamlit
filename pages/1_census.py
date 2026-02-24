@@ -10,7 +10,7 @@ import plotly.graph_objects as go
 import plotly.express as px
 
 # Configuration de la page
-st.set_page_config(page_title="Census Classifier", page_icon="📊", layout="wide")
+# st.set_page_config(page_title="Census Classifier", page_icon="📊", layout="wide")
 
 # Titre
 st.title("📊 Partie 1 - Classification Census")
